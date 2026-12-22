@@ -8,9 +8,9 @@
     "changelog": "Pathato mascot icon update."
   },
   "pathatoplus": {
-    "version": "1.0.1",
-    "changelog": "Screenshot Gallery improvements and Pathato branding."
-  },
+  "version": "1.0.2",
+  "changelog": "Added automatic update notifications."
+}
   "pathatofreelook": {
     "version": "1.0.2",
     "changelog": "Pathato mascot icon update."
