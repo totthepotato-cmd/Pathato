@@ -1,0 +1,18 @@
+{
+  "pathatocore": {
+    "version": "1.0.1",
+    "changelog": "Pathato branding update."
+  },
+  "pathatohud": {
+    "version": "1.2.14",
+    "changelog": "Pathato mascot icon update."
+  },
+  "pathatoplus": {
+    "version": "1.0.1",
+    "changelog": "Screenshot Gallery improvements and Pathato branding."
+  },
+  "pathatofreelook": {
+    "version": "1.0.2",
+    "changelog": "Pathato mascot icon update."
+  }
+}
